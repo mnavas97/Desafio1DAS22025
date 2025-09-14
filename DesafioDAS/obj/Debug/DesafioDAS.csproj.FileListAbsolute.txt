@@ -1,0 +1,10 @@
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\bin\Debug\DesafioDAS.exe.config
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\bin\Debug\DesafioDAS.exe
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\bin\Debug\DesafioDAS.pdb
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\obj\Debug\DesafioDAS.csproj.AssemblyReference.cache
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\obj\Debug\DesafioDAS.Form1.resources
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\obj\Debug\DesafioDAS.Properties.Resources.resources
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\obj\Debug\DesafioDAS.csproj.GenerateResource.cache
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\obj\Debug\DesafioDAS.csproj.CoreCompileInputs.cache
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\obj\Debug\DesafioDAS.exe
+C:\Users\marce\source\repos\DesafioDAS\DesafioDAS\obj\Debug\DesafioDAS.pdb
